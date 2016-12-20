@@ -11,4 +11,5 @@ For security purposes it's assumed the handler (pushhandler.ashx) is only access
 * Update a template to make specific fields shared
 
 **Performing a deployment**
+
 You would create a set of deployment scripts for a given feature. These would perform any transformation to the content you require. From a local machine (or CI box) you then push these scripts to the pushhandler via a set of command line tools. When Sinj receives these changes it communicates with the underlying Sitecore API's in order to apply the changes.
