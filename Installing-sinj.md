@@ -12,6 +12,8 @@ Your application is now ready to receive Sinj requests.
 
 **Configuring a deployment**
 
+_See further down for examples of each file type._
+
 A suggested Visual Studio structure you'd follow for a basic deployment would be:
 - Project.Sinj
  - Common
