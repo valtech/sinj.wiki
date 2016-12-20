@@ -32,3 +32,16 @@ A suggested Visual Studio structure you'd follow for a basic deployment would be
        - HelloWorld.js
        - deploy.bat
  - Deployer.ps1
+
+Any new feature would then get added into your scripts folder and deployed as required.
+
+**Example files**
+
+_/Environments/QA-Client.js_
+
+`var endpoint = "http://qa-cms.####/sitecore/sinj/pushhandler.ashx";`
+
+_/Environments/QA-Server.js_
+
+`var databases = ["master", "web"];`
+
