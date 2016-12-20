@@ -9,3 +9,6 @@ For security purposes it's assumed the handler (pushhandler.ashx) is only access
 * Upload an image to the media library
 * Query the tree to find selected items and then use these item's guids in multilist fields on other related items
 * Update a template to make specific fields shared
+
+**Performing a deployment**
+You would create a set of deployment scripts for a given feature. These would perform any transformation to the content you require. From a local machine (or CI box) you then push these scripts to the pushhandler via a set of command line tools. When Sinj receives these changes it communicates with the underlying Sitecore API's in order to apply the changes.
