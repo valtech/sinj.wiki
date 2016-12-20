@@ -31,7 +31,7 @@ A suggested Visual Studio structure you'd follow for a basic deployment would be
     - MyFirstDeploy
        - HelloWorld.js
        - deploy.bat
- - Deployer.ps1
+ - Deployer.ps1 (see [deployer.ps1] )
 
 Any new feature would then get added into your scripts folder and deployed as required.
 
