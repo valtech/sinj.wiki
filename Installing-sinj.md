@@ -33,7 +33,7 @@ A suggested Visual Studio structure you'd follow for a basic deployment would be
        - deploy.bat
  - Deployer.ps1 (see <https://github.com/tcuk/sinj/wiki/Deployer.ps1> )
 
-Any new feature would then get added into your scripts folder and deployed as required.
+Any new feature would then get added into your scripts folder and deployed as required by running **deploy.bat**.
 
 **Example files**
 
