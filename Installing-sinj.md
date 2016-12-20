@@ -31,7 +31,7 @@ A suggested Visual Studio structure you'd follow for a basic deployment would be
     - MyFirstDeploy
        - HelloWorld.js
        - deploy.bat
- - Deployer.ps1 (see [deployer.ps1] )
+ - Deployer.ps1 (see <https://github.com/tcuk/sinj/wiki/Deployer.ps1> )
 
 Any new feature would then get added into your scripts folder and deployed as required.
 
@@ -45,3 +45,43 @@ _/Environments/QA-Server.js_
 
 `var databases = ["master", "web"];`
 
+_/Scripts/MyFirstDeploy/HelloWorld.js_
+
+```
+var genericHtmlWidgetTemplate =
+{
+    id: "{08A0ECCE-8F60-40FE-A436-A31234EABA59}",
+    name: "Generic HTML",
+    parent: "/sitecore/Templates/Redesign/Site Content/Widget Data Sources",
+    sections: [
+        {
+            name: "Generic HTML Widget",
+            id: "{8EE3295D-7BCB-492F-AF5E-61B0BD31F417}",
+            fields: [
+                {
+                    name: "Widget Colour",
+                    id: "{1D0BB838-34F0-481A-A725-31729AE4C53F}",
+                    type: scFieldTypes.Droptree,
+                    source: "/sitecore/content/Settings/Widget Colours",
+                    "Short description": "this determines the default backgound and foreground colours"
+                }
+            ]
+        }
+    ]
+};
+
+for (var i = 0; i < databases.length; i++) {
+    var database = databases[i];
+    $sc.log("Running against database '" + database + "'");
+    $sc.use(database);
+
+    scInsertTemplate(genericHtmlWidgetTemplate);
+}
+```
+
+_/Scripts/MyFirstDeploy/HelloWorld.js_
+
+```
+powershell -File ../../Deploy.ps1
+pause
+```
